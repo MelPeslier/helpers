@@ -31,4 +31,4 @@ func _process(delta: float) -> void:
 	oh_pos_2.update_offset(Vector2(x_2, 0.0) )
 	
 	s = sin(time * 10.0) * 0.2
-	oh_scale.update_offset(Vector2(s, -s) )
+	oh_scale.update_offset(Vector2(s, s) )
