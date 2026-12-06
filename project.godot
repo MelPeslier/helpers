@@ -18,10 +18,6 @@ config/name="Helpers"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
-[autoload]
-
-TweenHelper="*uid://caoky2fxe48lb"
-
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/bymel/plugin.cfg")

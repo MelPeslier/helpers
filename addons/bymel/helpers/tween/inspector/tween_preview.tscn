@@ -1,0 +1,62 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://addons/bymel/helpers/tween/inspector/tween_preview.gd" id="1_root"]
+[ext_resource type="Script" path="res://addons/bymel/helpers/tween/inspector/curve_graph.gd" id="2_graph"]
+[ext_resource type="Script" path="res://addons/bymel/helpers/tween/inspector/motion_track.gd" id="3_track"]
+[ext_resource type="Script" path="res://addons/bymel/helpers/tween/inspector/velocity_bar.gd" id="4_velocity"]
+
+[node name="TweenPreview" type="VBoxContainer"]
+offset_right = 320.0
+offset_bottom = 240.0
+mouse_filter = 1
+theme_override_constants/separation = 4
+script = ExtResource("1_root")
+
+[node name="Header" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="InfoLabel" type="Label" parent="Header"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Sine · Out"
+text_overrun_behavior = 3
+
+[node name="DurationLabel" type="Label" parent="Header"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "1.00 s"
+
+[node name="SpeedButton" type="OptionButton" parent="Header"]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Vitesse de lecture"
+focus_mode = 0
+flat = true
+
+[node name="PlayButton" type="Button" parent="Header"]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Lecture / pause"
+focus_mode = 0
+flat = true
+
+[node name="CurveGraph" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Cliquer-glisser pour parcourir le tween"
+mouse_filter = 1
+mouse_default_cursor_shape = 10
+script = ExtResource("2_graph")
+
+[node name="MotionTrack" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("3_track")
+
+[node name="VelocityBar" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("4_velocity")

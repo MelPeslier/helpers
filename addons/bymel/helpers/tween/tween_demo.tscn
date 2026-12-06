@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://bi5uxowhahixo"]
+
+[ext_resource type="Script" uid="uid://blmjx1gmilhfr" path="res://addons/bymel/helpers/tween/tween_demo.gd" id="1_rd3w7"]
+[ext_resource type="Texture2D" uid="uid://c8dwvrl40jffc" path="res://icon.svg" id="2_31cat"]
+[ext_resource type="Script" uid="uid://d37lt2si0v3va" path="res://addons/bymel/helpers/tween/tween_curve_data.gd" id="2_t6xww"]
+[ext_resource type="Script" uid="uid://4met85yvtnia" path="res://addons/bymel/helpers/tween/tween_helper_data.gd" id="3_thd"]
+
+[sub_resource type="Curve" id="Curve_p3a8p"]
+_data = [Vector2(0.0023474172, 0), 0.0, 0.0, 0, 0, Vector2(0.34507042, 0.6983241), 0.0, 0.0, 0, 0, Vector2(0.7230047, 0.3351956), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Resource" id="Resource_vfypu"]
+script = ExtResource("2_t6xww")
+curve = SubResource("Curve_p3a8p")
+metadata/_custom_type_script = "uid://d37lt2si0v3va"
+
+[sub_resource type="Resource" id="Resource_move2"]
+script = ExtResource("3_thd")
+duration = 0.8
+metadata/_custom_type_script = "uid://4met85yvtnia"
+
+[sub_resource type="Resource" id="Resource_stagger_move"]
+script = ExtResource("3_thd")
+trans_type = 10
+duration = 0.45
+metadata/_custom_type_script = "uid://4met85yvtnia"
+
+[sub_resource type="Resource" id="Resource_stagger_interval"]
+script = ExtResource("3_thd")
+ease_type = 0
+duration = 0.6
+metadata/_custom_type_script = "uid://4met85yvtnia"
+
+[node name="TweenDemo" type="Node2D" unique_id=471951547]
+script = ExtResource("1_rd3w7")
+t_data = SubResource("Resource_vfypu")
+t_data_2 = SubResource("Resource_move2")
+stagger_profile = SubResource("Resource_stagger_move")
+stagger_interval = SubResource("Resource_stagger_interval")
+stagger_step = 0.36
+
+[node name="S1" type="Sprite2D" parent="." unique_id=2010810653]
+unique_name_in_owner = true
+position = Vector2(278, 533)
+texture = ExtResource("2_31cat")
+
+[node name="Target" type="Marker2D" parent="." unique_id=258827062]
+unique_name_in_owner = true
+position = Vector2(732, 238)
+
+[node name="S2" type="Sprite2D" parent="." unique_id=798933398]
+unique_name_in_owner = true
+modulate = Color(1, 0.75, 0.45, 1)
+position = Vector2(278, 238)
+texture = ExtResource("2_31cat")
+
+[node name="Target2" type="Marker2D" parent="." unique_id=1507300250]
+unique_name_in_owner = true
+position = Vector2(732, 533)
+
+[node name="Row" type="Node2D" parent="." unique_id=929984573]
+unique_name_in_owner = true
+position = Vector2(880, 560)
+
+[node name="Item1" type="Sprite2D" parent="Row" unique_id=373962059]
+scale = Vector2(0.32, 0.32)
+texture = ExtResource("2_31cat")
+
+[node name="Item2" type="Sprite2D" parent="Row" unique_id=2123306548]
+position = Vector2(46, 0)
+scale = Vector2(0.32, 0.32)
+texture = ExtResource("2_31cat")
+
+[node name="Item3" type="Sprite2D" parent="Row" unique_id=1874714010]
+position = Vector2(92, 0)
+scale = Vector2(0.32, 0.32)
+texture = ExtResource("2_31cat")
+
+[node name="Item4" type="Sprite2D" parent="Row" unique_id=2133442590]
+position = Vector2(138, 0)
+scale = Vector2(0.32, 0.32)
+texture = ExtResource("2_31cat")
+
+[node name="Item5" type="Sprite2D" parent="Row" unique_id=1408915064]
+position = Vector2(184, 0)
+scale = Vector2(0.32, 0.32)
+texture = ExtResource("2_31cat")
+
+[node name="Item6" type="Sprite2D" parent="Row" unique_id=573285107]
+position = Vector2(230, 0)
+scale = Vector2(0.32, 0.32)
+texture = ExtResource("2_31cat")
