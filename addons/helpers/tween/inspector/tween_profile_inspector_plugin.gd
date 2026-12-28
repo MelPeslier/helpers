@@ -1,7 +1,7 @@
 @tool
 extends EditorInspectorPlugin
 
-const PREVIEW_SCENE := preload("res://addons/bymel/helpers/tween/inspector/tween_preview.tscn")
+const PREVIEW_SCENE := preload("res://addons/helpers/tween/inspector/tween_preview.tscn")
 
 
 func _can_handle(object: Object) -> bool:

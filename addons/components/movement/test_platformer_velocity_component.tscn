@@ -1,8 +1,8 @@
 [gd_scene load_steps=8 format=3 uid="uid://cyeau28n3lsb7"]
 
-[ext_resource type="Script" uid="uid://b38mo6qih1ggb" path="res://addons/bymel/components/movement/velocity/platformer_velocity_component.gd" id="1_eas21"]
-[ext_resource type="Script" uid="uid://b2ll3yhqs5uxu" path="res://addons/bymel/components/movement/velocity/by_time/force_time_data.gd" id="2_c11uu"]
-[ext_resource type="Script" uid="uid://bdlel3nlngq35" path="res://addons/bymel/components/movement/velocity/by_distance/gravity_distance_data.gd" id="3_c11uu"]
+[ext_resource type="Script" uid="uid://b38mo6qih1ggb" path="res://addons/components/movement/velocity/platformer_velocity_component.gd" id="1_eas21"]
+[ext_resource type="Script" uid="uid://b2ll3yhqs5uxu" path="res://addons/components/movement/velocity/by_time/force_time_data.gd" id="2_c11uu"]
+[ext_resource type="Script" uid="uid://bdlel3nlngq35" path="res://addons/components/movement/velocity/by_distance/gravity_distance_data.gd" id="3_c11uu"]
 
 [sub_resource type="Resource" id="Resource_c11uu"]
 script = ExtResource("2_c11uu")

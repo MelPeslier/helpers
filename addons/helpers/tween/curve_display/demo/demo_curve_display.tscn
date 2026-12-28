@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://disswufv4ddhd"]
 
-[ext_resource type="Script" uid="uid://c3pm71gx34hiw" path="res://addons/bymel/helpers/tween/curve_display/demo/demo_curve_display.gd" id="1_2fbsw"]
+[ext_resource type="Script" uid="uid://c3pm71gx34hiw" path="res://addons/helpers/tween/curve_display/demo/demo_curve_display.gd" id="1_2fbsw"]
 
 [sub_resource type="Curve" id="Curve_gflb3"]
 

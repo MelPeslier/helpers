@@ -20,7 +20,7 @@ config/icon="res://icon.svg"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/bymel/plugin.cfg")
+enabled=PackedStringArray("res://addons/helpers/plugin.cfg", "res://addons/components/plugin.cfg")
 
 [rendering]
 

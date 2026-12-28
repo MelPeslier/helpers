@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bi5uxowhahixo"]
 
-[ext_resource type="Script" uid="uid://blmjx1gmilhfr" path="res://addons/bymel/helpers/tween/tween_demo.gd" id="1_rd3w7"]
+[ext_resource type="Script" uid="uid://blmjx1gmilhfr" path="res://addons/helpers/tween/tween_demo.gd" id="1_rd3w7"]
 [ext_resource type="Texture2D" uid="uid://c8dwvrl40jffc" path="res://icon.svg" id="2_31cat"]
-[ext_resource type="Script" uid="uid://d37lt2si0v3va" path="res://addons/bymel/helpers/tween/tween_curve_data.gd" id="2_t6xww"]
-[ext_resource type="Script" uid="uid://4met85yvtnia" path="res://addons/bymel/helpers/tween/tween_helper_data.gd" id="3_thd"]
+[ext_resource type="Script" uid="uid://d37lt2si0v3va" path="res://addons/helpers/tween/tween_curve_data.gd" id="2_t6xww"]
+[ext_resource type="Script" uid="uid://4met85yvtnia" path="res://addons/helpers/tween/tween_helper_data.gd" id="3_thd"]
 
 [sub_resource type="Curve" id="Curve_p3a8p"]
 _data = [Vector2(0.0023474172, 0), 0.0, 0.0, 0, 0, Vector2(0.34507042, 0.6983241), 0.0, 0.0, 0, 0, Vector2(0.7230047, 0.3351956), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]

@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://biwxfibdwkgnc"]
 
-[ext_resource type="Script" uid="uid://34ri31ax15d4" path="res://addons/bymel/helpers/tween/curve_display/curve_display.gd" id="1_2dngh"]
+[ext_resource type="Script" uid="uid://34ri31ax15d4" path="res://addons/helpers/tween/curve_display/curve_display.gd" id="1_2dngh"]
 [ext_resource type="Texture2D" uid="uid://c8dwvrl40jffc" path="res://icon.svg" id="2_1gicq"]
 
 [node name="CurveDisplay" type="Control"]
